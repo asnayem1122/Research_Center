@@ -1,7 +1,8 @@
 from typing import List, Union
-from pydantic import AnyHttpUrl, field_validator
+from pydantic import field_validator, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 import json
+import secrets
 
 
 class Settings(BaseSettings):
@@ -9,15 +10,15 @@ class Settings(BaseSettings):
     VERSION: str = "1.0.0"
     API_V1_STR: str = "/api/v1"
     
-    SECRET_KEY: str = "AIRIC_super_secret_production_jwt_signing_key_change_in_prod"
-    REFRESH_SECRET_KEY: str = "AIRIC_super_secret_refresh_token_key_change_in_prod"
+    SECRET_KEY: str = ""
+    REFRESH_SECRET_KEY: str = ""
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440
     REFRESH_TOKEN_EXPIRE_DAYS: int = 7
     
     DATABASE_URL: str = "sqlite+aiosqlite:///./AIRIC.db"
     
-    CORS_ORIGINS: List[str] = [
+    CORS_ORIGINS: Union[List[str], str] = [
         "http://localhost:5173",
         "http://localhost:3000",
         "http://localhost:8080",
@@ -31,10 +32,24 @@ class Settings(BaseSettings):
     @classmethod
     def assemble_cors_origins(cls, v: Union[str, List[str]]) -> List[str]:
         if isinstance(v, str) and not v.startswith("["):
-            return [i.strip() for i in v.split(",")]
+            return [i.strip() for i in v.split(",") if i.strip()]
         elif isinstance(v, str):
             return json.loads(v)
         return v
+
+    @model_validator(mode="after")
+    def validate_secrets(self) -> "Settings":
+        if self.ENVIRONMENT.lower() == "production":
+            if not self.SECRET_KEY or len(self.SECRET_KEY) < 32:
+                raise ValueError("SECRET_KEY must be set to a strong secret (>= 32 chars) in production")
+            if not self.REFRESH_SECRET_KEY or len(self.REFRESH_SECRET_KEY) < 32:
+                raise ValueError("REFRESH_SECRET_KEY must be set to a strong secret (>= 32 chars) in production")
+        else:
+            if not self.SECRET_KEY:
+                self.SECRET_KEY = secrets.token_urlsafe(32)
+            if not self.REFRESH_SECRET_KEY:
+                self.REFRESH_SECRET_KEY = secrets.token_urlsafe(32)
+        return self
 
     model_config = SettingsConfigDict(
         env_file=".env",
