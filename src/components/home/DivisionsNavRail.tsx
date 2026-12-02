@@ -103,14 +103,11 @@ export const DivisionsNavRail: React.FC = () => {
           onMouseEnter={() => setActiveDivision(null)}
           className="group relative px-3 py-2 sm:py-2.5 transition-all duration-150 cursor-pointer flex items-center justify-between hover:bg-slate-50 dark:hover:bg-slate-800/50 text-slate-800 dark:text-slate-200 border-l-4 border-transparent hover:border-cyan-500"
         >
-          {/* Left: Option Name & Subtitle */}
+          {/* Left: Option Name only (No subtitle) */}
           <div className="min-w-0 pr-2">
             <h4 className="text-xs sm:text-[13px] font-bold tracking-tight truncate leading-tight group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
               Apps & Software
             </h4>
-            <p className="text-[10px] text-slate-500 dark:text-slate-400 group-hover:text-cyan-600 dark:group-hover:text-cyan-300 transition-colors truncate mt-0.5">
-              Proprietary Software Systems
-            </p>
           </div>
 
           {/* Right: Chevron Icon matching wireframe */}

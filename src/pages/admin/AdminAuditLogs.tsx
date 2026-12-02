@@ -10,7 +10,7 @@ export const AdminAuditLogs: React.FC = () => {
   const logs = [
     {
       id: 'log-1',
-      user: 'Prof. Dr. Sarah Lin (Director)',
+      user: 'Prof. Dr. Hu Guoqing (Chief Advisor)',
       action: 'APPROVED_PUBLICATION',
       entity: 'NeuroLogic-v2 NeurIPS 2025 Paper',
       timestamp: '2026-08-28 16:42:10 UTC',
@@ -18,7 +18,7 @@ export const AdminAuditLogs: React.FC = () => {
     },
     {
       id: 'log-2',
-      user: 'Dr. Marcus Vance (Faculty Lead)',
+      user: 'Mashkurul Alam Ohi (Research Scientist)',
       action: 'UPDATE_PROJECT_MILESTONE',
       entity: 'LaproSplat Surgical Clinical Trial Year 2',
       timestamp: '2026-08-27 11:20:04 UTC',
@@ -36,7 +36,7 @@ export const AdminAuditLogs: React.FC = () => {
       id: 'log-4',
       user: 'Office of Sponsored Research',
       action: 'ASSIGN_COLLABORATION_PI',
-      entity: 'Partner: Siemens Healthineers -> Dr. Marcus Vance',
+      entity: 'Partner: Siemens Healthineers -> Mashkurul Alam Ohi',
       timestamp: '2026-08-22 14:02:19 UTC',
       ip: '192.168.10.12',
     }

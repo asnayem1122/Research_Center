@@ -72,54 +72,10 @@ export const Divisions: React.FC = () => {
 
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
             <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-semibold uppercase tracking-wider bg-cyan-500/10 text-cyan-300 border border-cyan-500/30 mb-4">
-                <Layers className="w-3.5 h-3.5" />
-                {activeDivision ? `Division ${activeDivision.number} of 10` : 'Institute Structure Matrix'}
-              </div>
-              <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-4">
+              <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-2">
                 {activeDivision ? activeDivision.name : 'Organizational Ecosystem'}
               </h1>
-              <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-                {activeDivision
-                  ? activeDivision.tagline
-                  : 'Ten interconnected scientific and engineering divisions operating collaboratively from fundamental theory to licensed commercial deep-tech.'}
-              </p>
             </div>
-
-            {/* Quick Stats Pill or Category Badge */}
-            {activeDivision ? (
-              <div className="bg-slate-800/80 backdrop-blur-md p-4 rounded-xl border border-slate-700/80 shrink-0">
-                <div className="text-xs font-mono text-cyan-400 mb-1">Division Classification</div>
-                <div className="text-lg font-bold text-white mb-2">{activeDivision.category}</div>
-                <div className="flex items-center gap-2">
-                  <Badge variant="outline" className="text-xs bg-cyan-950/60 text-cyan-300 border-cyan-800">
-                    {activeDivision.badge}
-                  </Badge>
-                  <span className="text-xs text-slate-400 font-mono">
-                    TRL Range 1–9
-                  </span>
-                </div>
-              </div>
-            ) : (
-              <div className="grid grid-cols-2 gap-3 bg-slate-800/80 backdrop-blur-md p-4 rounded-xl border border-slate-700/80 shrink-0">
-                <div className="text-center p-2 bg-slate-900/60 rounded-lg">
-                  <div className="text-2xl font-bold font-mono text-cyan-400">10</div>
-                  <div className="text-[10px] font-mono uppercase text-slate-400">Divisions</div>
-                </div>
-                <div className="text-center p-2 bg-slate-900/60 rounded-lg">
-                  <div className="text-2xl font-bold font-mono text-emerald-400">10</div>
-                  <div className="text-[10px] font-mono uppercase text-slate-400">Software Apps</div>
-                </div>
-                <div className="text-center p-2 bg-slate-900/60 rounded-lg">
-                  <div className="text-2xl font-bold font-mono text-indigo-400">52+</div>
-                  <div className="text-[10px] font-mono uppercase text-slate-400">Patents</div>
-                </div>
-                <div className="text-center p-2 bg-slate-900/60 rounded-lg">
-                  <div className="text-2xl font-bold font-mono text-rose-400">280+</div>
-                  <div className="text-[10px] font-mono uppercase text-slate-400">Publications</div>
-                </div>
-              </div>
-            )}
           </div>
         </div>
       </section>
@@ -298,49 +254,8 @@ export const Divisions: React.FC = () => {
               )}
             </div>
 
-            {/* Right Column: Leadership Card, Stats, Facilities, Actions */}
+            {/* Right Column: Stats, Facilities, Actions */}
             <div className="space-y-6">
-              {/* Leadership Profile Card */}
-              <div className="bg-slate-900/80 rounded-2xl border border-slate-800 p-6">
-                <h3 className="text-xs font-mono uppercase tracking-wider text-cyan-400 mb-4 flex items-center gap-1.5">
-                  <Users className="w-3.5 h-3.5" /> Division Leadership
-                </h3>
-
-                <div className="flex items-center gap-4 mb-4">
-                  <img
-                    src={activeDivision.leadership.avatar}
-                    alt={activeDivision.leadership.name}
-                    className="w-16 h-16 rounded-2xl object-cover border-2 border-cyan-500/40 shadow-md shadow-cyan-950/40 shrink-0"
-                  />
-                  <div>
-                    <div className="text-[11px] font-mono text-cyan-400">{activeDivision.leadership.role}</div>
-                    <h4 className="font-bold text-white text-base">{activeDivision.leadership.name}</h4>
-                    <p className="text-xs text-slate-400">{activeDivision.leadership.title}</p>
-                  </div>
-                </div>
-
-                <div className="bg-slate-950/70 p-3.5 rounded-xl border border-slate-800 text-xs text-slate-300 leading-relaxed mb-4 italic">
-                  "{activeDivision.leadership.bio}"
-                </div>
-
-                <div className="space-y-2 text-xs">
-                  <div className="text-slate-400">
-                    <span className="font-mono text-slate-500 block uppercase text-[10px]">Specialization</span>
-                    <span className="text-slate-300">{activeDivision.leadership.specialization}</span>
-                  </div>
-                </div>
-
-                <div className="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between">
-                  <Link
-                    to="/experts"
-                    className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg border border-slate-700 text-slate-300 hover:text-white hover:border-cyan-500/40 text-xs transition-colors"
-                  >
-                    <Users className="w-3.5 h-3.5 mr-1.5 text-cyan-400" />
-                    View Division Faculty
-                  </Link>
-                </div>
-              </div>
-
               {/* Division Metrics */}
               <div className="bg-slate-900/80 rounded-2xl border border-slate-800 p-6">
                 <h3 className="text-xs font-mono uppercase tracking-wider text-slate-400 mb-4">

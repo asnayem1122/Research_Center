@@ -106,13 +106,13 @@ export const AdminLayout: React.FC = () => {
         <div className="pt-4 border-t border-slate-200 dark:border-slate-800 space-y-3 shrink-0">
           <div className="flex items-center gap-3 px-2">
             <img
-              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80"
-              alt="Prof. Sarah Lin"
+              src="/prof-dr-hu-guoqing.jpg"
+              alt="Prof. Dr. Hu Guoqing"
               className="w-9 h-9 rounded-xl object-cover border border-purple-300 dark:border-purple-500/40 shadow-xs shrink-0"
             />
             <div className="flex-1 min-w-0">
-              <div className="text-xs font-bold text-slate-900 dark:text-slate-100 truncate">Prof. Dr. Sarah Lin</div>
-              <div className="text-[10px] text-purple-700 dark:text-purple-400 font-mono font-semibold truncate">Founding Director</div>
+              <div className="text-xs font-bold text-slate-900 dark:text-slate-100 truncate">Prof. Dr. Hu Guoqing</div>
+              <div className="text-[10px] text-purple-700 dark:text-purple-400 font-mono font-semibold truncate">Chief Advisor</div>
             </div>
           </div>
 

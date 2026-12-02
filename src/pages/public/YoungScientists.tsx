@@ -16,7 +16,7 @@ const cohorts = [
     track: 'Quantum Algorithm Optimization',
     institution: 'BAUST, Computer Science',
     achievement: 'Co-authored JAIR paper on surface code error mitigation',
-    mentor: 'Prof. Sarah Lin',
+    mentor: 'Prof. Dr. Hu Guoqing',
     year: '2026 Fellow',
   },
   {
@@ -24,7 +24,7 @@ const cohorts = [
     track: 'Phytopathology Vision AI',
     institution: 'Dhaka University, Dept. of Botany',
     achievement: 'Lead dataset developer for FlowerDoctorBD (250k images)',
-    mentor: 'Dr. Marcus Vance',
+    mentor: 'Mashkurul Alam Ohi',
     year: '2026 Fellow',
   },
   {
@@ -32,7 +32,7 @@ const cohorts = [
     track: 'Autonomous SCADA Defense',
     institution: 'BUET, Electrical & Electronic Eng.',
     achievement: 'Won Global CyberDef Challenge; developed CyberShield microgrid testbed',
-    mentor: 'Dr. Elena Rostova',
+    mentor: 'Mehadi Talha',
     year: '2025 Fellow',
   },
   {
@@ -40,7 +40,7 @@ const cohorts = [
     track: 'Clinical NLP & Medical Telemetry',
     institution: 'DMC / BAUST Joint Bio-Informatics',
     achievement: 'Developed ECG automated anomaly detection pipeline in MyHeart',
-    mentor: 'Dr. Marcus Vance',
+    mentor: 'Mashkurul Alam Ohi',
     year: '2026 Fellow',
   },
 ];

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { 
-  Mail, Phone, MapPin, Send,
+  Mail, MapPin, Send,
   Sparkles, Building2, CheckCircle2 
 } from 'lucide-react';
 import { Badge } from '../../components/ui/Badge';
@@ -86,68 +86,70 @@ export const Contact: React.FC = () => {
                 </div>
                 <div>
                   <h3 className="text-base font-bold text-slate-900 dark:text-slate-100">Main Center Headquarters</h3>
-                  <p className="text-xs text-slate-500 dark:text-slate-400">Turing Hall & Commercialization Quad</p>
+                  <p className="text-xs text-slate-500 dark:text-slate-400">AIRIC Institute — <span className="italic">Innovation Center BD</span></p>
                 </div>
               </div>
 
               <div className="space-y-2.5 text-xs text-slate-600 dark:text-slate-300">
                 <p className="flex items-start gap-2">
                   <MapPin className="w-4 h-4 text-cyan-600 dark:text-cyan-400 shrink-0 mt-0.5" />
-                  <span>450 Innovation Parkway, Cambridge Research Park, MA 02142, USA</span>
+                  <span>House: 30 (6th Flr), Road: 1/A, Block -J, Baridhara, Dhaka-1212</span>
                 </p>
-                <p className="flex items-center gap-2">
-                  <Phone className="w-4 h-4 text-cyan-600 dark:text-cyan-400 shrink-0" />
-                  <span>+1 (617) 890-2100 (Administrative Mainline)</span>
-                </p>
-                <p className="flex items-center gap-2">
-                  <Mail className="w-4 h-4 text-cyan-600 dark:text-cyan-400 shrink-0" />
-                  <span>contact@AIRIC.org</span>
-                </p>
+                <div className="flex items-start gap-2">
+                  <Mail className="w-4 h-4 text-cyan-600 dark:text-cyan-400 shrink-0 mt-0.5" />
+                  <div className="flex flex-col gap-1">
+                    <a href="mailto:airicinstitute@gmail.com" className="hover:text-cyan-700 dark:hover:text-cyan-400 transition-colors">
+                      airicinstitute@gmail.com
+                    </a>
+                    <a href="mailto:innovationcenterbd@gmail.com" className="hover:text-cyan-700 dark:hover:text-cyan-400 transition-colors">
+                      innovationcenterbd@gmail.com
+                    </a>
+                  </div>
+                </div>
               </div>
             </Card>
 
             {/* Specialized Inboxes */}
             <Card className="p-6 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 shadow-xs space-y-3">
               <h4 className="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider font-mono">
-                Direct Department Contacts
+                Official Email Channels
               </h4>
               <div className="space-y-2 text-xs">
-                <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+                <a
+                  href="mailto:airicinstitute@gmail.com"
+                  className="p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/40 transition-colors flex items-center justify-between"
+                >
                   <div>
-                    <div className="font-semibold text-slate-900 dark:text-slate-200">Admissions & Fellowships</div>
-                    <div className="text-slate-500">fellowships@AIRIC.org</div>
+                    <div className="font-semibold text-slate-900 dark:text-slate-200">AIRIC Institute</div>
+                    <div className="text-slate-500">airicinstitute@gmail.com</div>
                   </div>
-                  <Badge variant="outline">Recruitment</Badge>
-                </div>
-                <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+                  <Badge variant="outline">Institute</Badge>
+                </a>
+                <a
+                  href="mailto:innovationcenterbd@gmail.com"
+                  className="p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/40 transition-colors flex items-center justify-between"
+                >
                   <div>
-                    <div className="font-semibold text-slate-900 dark:text-slate-200">Office of Commercialization & Grants</div>
-                    <div className="text-slate-500">commercialization@AIRIC.org</div>
+                    <div className="font-semibold text-slate-900 dark:text-slate-200 italic">Innovation Center BD</div>
+                    <div className="text-slate-500">innovationcenterbd@gmail.com</div>
                   </div>
-                  <Badge variant="cyan">Tech Transfer</Badge>
-                </div>
-                <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
-                  <div>
-                    <div className="font-semibold text-slate-900 dark:text-slate-200">Press & Scientific Communications</div>
-                    <div className="text-slate-500">media@AIRIC.org</div>
-                  </div>
-                  <Badge variant="outline">Press</Badge>
-                </div>
+                  <Badge variant="cyan">Innovation</Badge>
+                </a>
               </div>
             </Card>
 
-            {/* Simulated Campus Map View */}
+            {/* Campus Location View */}
             <div className="relative h-48 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xs">
               <img
                 src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=800&q=80"
-                alt="AIRIC Campus Map"
+                alt="AIRIC Campus Location"
                 className="w-full h-full object-cover opacity-75"
               />
-              <div className="absolute inset-0 bg-slate-900/20 dark:bg-navy-950/40 flex items-center justify-center">
+              <div className="absolute inset-0 bg-slate-900/20 dark:bg-navy-950/40 flex items-center justify-center p-4">
                 <div className="p-3 rounded-2xl bg-white/95 dark:bg-navy-950/90 border border-slate-200 dark:border-cyan-500/40 text-center backdrop-blur-md shadow-md">
                   <MapPin className="w-5 h-5 text-cyan-600 dark:text-cyan-400 mx-auto mb-1 animate-bounce" />
-                  <div className="text-xs font-bold text-slate-900 dark:text-slate-100">AIRIC Innovation Pavilion</div>
-                  <div className="text-[10px] text-cyan-700 dark:text-cyan-300 font-mono">Cambridge Commercialization Quad</div>
+                  <div className="text-xs font-bold text-slate-900 dark:text-slate-100">AIRIC Institute — <span className="italic font-medium">Innovation Center BD</span></div>
+                  <div className="text-[10px] text-cyan-700 dark:text-cyan-300 font-mono">House: 30 (6th Flr), Road: 1/A, Block -J, Baridhara, Dhaka-1212</div>
                 </div>
               </div>
             </div>
@@ -187,7 +189,7 @@ export const Contact: React.FC = () => {
                         required
                         value={formData.name}
                         onChange={e => setFormData({ ...formData, name: e.target.value })}
-                        placeholder="e.g. Dr. Maya Lin"
+                        placeholder="Your full name"
                       />
                     </div>
                     <div>
@@ -197,7 +199,7 @@ export const Contact: React.FC = () => {
                         required
                         value={formData.email}
                         onChange={e => setFormData({ ...formData, email: e.target.value })}
-                        placeholder="m.lin@institution.org"
+                        placeholder="name@institution.org"
                       />
                     </div>
                   </div>

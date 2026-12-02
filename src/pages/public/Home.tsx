@@ -49,12 +49,7 @@ export const Home: React.FC = () => {
   };
 
   return (
-    <div className="flex-1 w-full flex flex-col lg:flex-row relative bg-slate-50/50 dark:bg-slate-950">
-      {/* Desktop Left Navigation Rail (10 Divisions with Subtitles & Hover Flyouts, sticky on scroll) */}
-      <aside className="hidden lg:block lg:w-[275px] xl:w-[295px] shrink-0 sticky top-[64px] h-[calc(100vh-64px)] z-30 overflow-hidden border-r border-slate-200 dark:border-slate-800">
-        <DivisionsNavRail />
-      </aside>
-
+    <div className="flex-1 w-full flex flex-col relative bg-slate-50/50 dark:bg-slate-950">
       {/* Main Page Body: All 12 Sections */}
       <div className="flex-1 min-w-0 overflow-hidden">
         {/* Mobile & Tablet Quick Division Showcase Strip (Visible only on < lg) */}
@@ -171,24 +166,6 @@ export const Home: React.FC = () => {
                   Collaborate With AIRIC
                 </Button>
               </Link>
-            </motion.div>
-
-            {/* Institutional Indicators */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.8, delay: 0.5 }}
-              className="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-500 dark:text-slate-400 font-mono"
-            >
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-cyan-600 dark:text-cyan-400" /> Peer-Reviewed Open Science
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-cyan-600 dark:text-cyan-400" /> Deep-Tech Spinout Pipeline
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-cyan-600 dark:text-cyan-400" /> Global Industry Commercialization
-              </span>
             </motion.div>
           </div>
         </section>
@@ -357,8 +334,12 @@ export const Home: React.FC = () => {
                       </CardHeader>
                     </div>
                     <CardFooter className="pt-2 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-                      <span className="text-xs text-slate-600 dark:text-slate-400 font-medium">
-                        Grant: <strong className="text-slate-900 dark:text-slate-200">{proj.fundingAmount}</strong>
+                      <span className="text-xs text-slate-600 dark:text-slate-400 font-medium truncate pr-2">
+                        {proj.fundingAmount ? (
+                          <>Grant: <strong className="text-slate-900 dark:text-slate-200">{proj.fundingAmount}</strong></>
+                        ) : (
+                          <strong className="text-slate-800 dark:text-slate-300">{proj.fundingBody}</strong>
+                        )}
                       </span>
                       <Link to={`/projects/${proj.slug}`}>
                         <Button variant="cyan" size="sm">

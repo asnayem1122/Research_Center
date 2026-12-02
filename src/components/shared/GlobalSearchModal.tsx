@@ -115,7 +115,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ isOpen, on
             <div className="py-8 text-center text-slate-500 dark:text-slate-400">
               <Sparkles className="w-8 h-8 text-cyan-500/70 mx-auto mb-3 animate-pulse-slow" />
               <p className="text-sm font-medium text-slate-700 dark:text-slate-300">Search the complete AIRIC Knowledge Graph</p>
-              <p className="text-xs text-slate-500 mt-1">Try "Neuro-Symbolic", "Sarah Lin", "Surgical Vision", "Quantum", "Fellowship"</p>
+              <p className="text-xs text-slate-500 mt-1">Try "CardioRisk", "Mashkurul Alam Ohi", "AgriSmart", "DengueAI", "Fellowship"</p>
             </div>
           )}
 

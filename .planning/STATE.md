@@ -1,41 +1,30 @@
 ---
 gsd_state_version: "1.0"
-milestone: v1.7
-milestone_name: Appoint MD. Ahnaf Shahryar Nayem & Restore Advisors
-status: completed
-last_updated: "2026-11-20T21:48:00.000Z"
-last_activity: 2026-11-20
+milestone: v2.1
+milestone_name: Official Contact Info, Dhaka Address & Italic Subtitle Styling
+status: blocked_on_deploy_auth
+last_updated: "2026-11-29T03:42:00.000Z"
+last_activity: 2026-11-29
 progress:
-  total_phases: 2
+  total_phases: 3
   completed_phases: 2
-  total_plans: 2
+  total_plans: 3
   completed_plans: 2
-  percent: 100
+  percent: 85
 ---
 
-# Project State: Experts Page Roster (5 Specialists)
+# Project State: Official Contact Info & Brand Subtitle Refinement
 
 ## Project Reference
 
-See: [.planning/PROJECT.md](file:///F:/Talha/ARIRCC/.planning/PROJECT.md)  
-See: [.planning/REQUIREMENTS.md](file:///F:/Talha/ARIRCC/.planning/REQUIREMENTS.md)  
-See: [.planning/ROADMAP.md](file:///F:/Talha/ARIRCC/.planning/ROADMAP.md)  
+See: [.planning/PROJECT.md](file:///c:/Projects/Research_Center/.planning/PROJECT.md)  
+See: [.planning/REQUIREMENTS.md](file:///c:/Projects/Research_Center/.planning/REQUIREMENTS.md)  
+See: [.planning/ROADMAP.md](file:///c:/Projects/Research_Center/.planning/ROADMAP.md)  
 
-**Core value:** Restored Prof. Dr. Hu Guoqing (Chief Advisor) and Lt Col Md Shameem Reza, PhD (retd) (Executive Advisor) alongside Mashkurul Alam Ohi (Scientist), Mehadi Talha (AI Engineer), and MD. Ahnaf Shahryar Nayem (Software Engineer).
-
-## Active Roster on Experts Page
-
-| Personnel | Role | Category | Status |
-|---|---|---|---|
-| **Prof. Dr. Hu Guoqing** | Chief Advisor | Leadership | Active (Top Row Centered) |
-| **Lt Col Md Shameem Reza, PhD (retd)** | Executive Advisor | Leadership | Active |
-| **Mashkurul Alam Ohi** | Research Scientist | Scientist | Active |
-| **Mehadi Talha** | AI Engineer | AI Engineer | Active |
-| **MD. Ahnaf Shahryar Nayem** | Software Engineer | Software Engineer | Active |
-| **Vite & TS Build** | — | — | PASS |
+**Core value:** Accurate Baridhara Dhaka-1212 headquarters address, official Gmail contacts (`airicinstitute@gmail.com`, `innovationcenterbd@gmail.com`), italic & small `Innovation Center BD` brand subtitle, and zero mock contact/personnel residue.
 
 ## Current Position
 
-Phase: Restored Advisors & Maintained Roster
-Status: Verified & Built
-Last activity: 2026-11-20 — Restored Chief Advisor and Shamim Reza
+Phase: Phase 28 - Build Verification & Live Netlify Deployment
+Status: Build verified (0 errors); Netlify deployment blocked pending fresh Netlify CLI login or MCP reconnect.
+Last activity: 2026-11-29 — All source updates built and verified locally on localhost:5173.

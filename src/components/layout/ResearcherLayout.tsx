@@ -100,13 +100,13 @@ export const ResearcherLayout: React.FC = () => {
         <div className="pt-4 border-t border-slate-200 dark:border-slate-800/80 space-y-3 shrink-0">
           <div className="flex items-center gap-3 px-2">
             <img
-              src={user?.avatar || 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80'}
+              src={user?.avatar || '/mashkurul-alam-ohi.png'}
               alt={user?.name}
               className="w-9 h-9 rounded-xl object-cover border border-cyan-300 dark:border-cyan-500/40 shadow-xs shrink-0"
             />
             <div className="flex-1 min-w-0">
-              <div className="text-xs font-bold text-slate-900 dark:text-slate-100 truncate">{user?.name || 'Dr. Marcus Vance'}</div>
-              <div className="text-[10px] text-cyan-700 dark:text-cyan-400 font-mono font-semibold truncate">{user?.title || 'Lead Investigator'}</div>
+              <div className="text-xs font-bold text-slate-900 dark:text-slate-100 truncate">{user?.name || 'Mashkurul Alam Ohi'}</div>
+              <div className="text-[10px] text-cyan-700 dark:text-cyan-400 font-mono font-semibold truncate">{user?.title || 'Research Scientist'}</div>
             </div>
           </div>
 
@@ -139,7 +139,7 @@ export const ResearcherLayout: React.FC = () => {
               <Menu className="w-5 h-5" />
             </button>
             <div className="text-xs text-slate-500 dark:text-slate-400 font-mono hidden sm:block">
-              Connected to <strong className="text-cyan-700 dark:text-cyan-400">AIRIC Secure Node (Cambridge-East)</strong>
+              Connected to <strong className="text-cyan-700 dark:text-cyan-400">AIRIC Secure Node (Baridhara, Dhaka)</strong>
             </div>
           </div>
 

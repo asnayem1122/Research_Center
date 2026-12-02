@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Github, Linkedin, BookOpen, Shield, Globe, Sparkles } from 'lucide-react';
+import { ArrowRight, Github, Linkedin, BookOpen, Shield, Globe, Sparkles, Mail, MapPin } from 'lucide-react';
 import { useToast } from '../../context/ToastContext';
 import { Logo } from '../ui/Logo';
 
@@ -33,6 +33,24 @@ export const Footer: React.FC = () => {
             <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed max-w-sm">
               Advancing scientific frontiers, nurturing breakthrough innovation, and translating laboratory discoveries into world-changing commercial technologies.
             </p>
+            <div className="space-y-2 text-xs text-slate-600 dark:text-slate-400 pt-1">
+              <div className="flex items-start gap-2">
+                <MapPin className="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400 shrink-0 mt-0.5" />
+                <span>House: 30 (6th Flr), Road: 1/A, Block -J, Baridhara, Dhaka-1212</span>
+              </div>
+              <div className="flex items-start gap-2">
+                <Mail className="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400 shrink-0 mt-0.5" />
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <a href="mailto:airicinstitute@gmail.com" className="hover:text-cyan-700 dark:hover:text-cyan-400 transition-colors">
+                    airicinstitute@gmail.com
+                  </a>
+                  <span className="text-slate-400">•</span>
+                  <a href="mailto:innovationcenterbd@gmail.com" className="hover:text-cyan-700 dark:hover:text-cyan-400 transition-colors">
+                    innovationcenterbd@gmail.com
+                  </a>
+                </div>
+              </div>
+            </div>
             <div className="pt-2 flex items-center gap-3">
               <a
                 href="https://github.com"

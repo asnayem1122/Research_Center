@@ -51,15 +51,40 @@
 
 ---
 
-## Milestone 7: Appoint MD. Ahnaf Shahryar Nayem as Software Engineer (Completed)
+## Milestone 9: Global Left Menubar, Real Projects Integration & Mock Cleanup (Completed)
 
-### Phase 19: Software Engineer Data Modeling & Portrait Asset Integration
-- [x] Save uploaded portrait to `public/ahnaf-shahryar-nayem.jpg` and `src/assets/ahnaf-shahryar-nayem.jpg`.
-- [x] Add MD. Ahnaf Shahryar Nayem into `src/data/researchers.ts` with contact email `asnayem1122@gmail.com`, phone `+880 17038957`, and role `Software Engineer`.
-- **Requirements**: REQ-SWE-01, REQ-SWE-02
+### Phase 23: Global Layout & Homepage Hero Indicator Cleanup
+- [x] Integrate `DivisionsNavRail` into `Layout.tsx` for all public routes with responsive styling.
+- [x] Remove the 3-indicator checkmark element from `Home.tsx`.
+- **Requirements**: REQ-LAYOUT-01, REQ-LAYOUT-02, REQ-HOMEPAGE-01
 
-### Phase 20: Experts Directory UI Integration & Verification
-- [x] Connect MD. Ahnaf Shahryar Nayem to `/experts` under Leadership & Research Faculty in the Software Engineer category.
-- [x] Verify category filter pills, ribbon label (`SOFTWARE ENGINEER`), statistics counters (5 total appointed specialists), and responsive cards.
-- [x] Verify production build with `npm run build`.
-- **Requirements**: REQ-SWE-03, REQ-SWE-04, REQ-SWE-05, REQ-SWE-06
+### Phase 24: Real 14 Projects & Faculty Data Integration
+- [x] Add Prof. Dr. S.M. Jahangir Alam into `researchers.ts`.
+- [x] Replace `projects.ts` entries with the 14 verified projects, team members, supervisors, and contacts.
+- [x] Purge mock publications from `publications.ts` (retaining Ohi's verified paper).
+- [x] Clean up mock research areas in `researchAreas.ts`.
+- **Requirements**: REQ-DATA-01, REQ-DATA-02, REQ-DATA-03, REQ-DATA-04
+
+### Phase 25: Build Verification & Netlify Production Deployment
+- [x] Run `npm run build` and verify clean TypeScript compilation.
+- [x] Deploy live to Netlify and verify public accessibility.
+- **Requirements**: REQ-DEPLOY-01, REQ-DEPLOY-02
+
+---
+
+## Milestone 10: Official Contact Info, Dhaka Address & Italic Subtitle Styling (Built & Verified)
+
+### Phase 26: Brand Typography & Official Contact/Footer Integration
+- [x] Format `Innovation Center BD` in italic and small sizing in `Logo.tsx`.
+- [x] Update `Contact.tsx` and `Footer.tsx` with Dhaka-1212 Baridhara address and official Gmail addresses.
+- **Requirements**: REQ-TYPO-01, REQ-CONTACT-01, REQ-CONTACT-02
+
+### Phase 27: Site-Wide Data Consistency & Mock Residue Cleanup
+- [x] Replace stale Cambridge locations, `.edu` emails, and residual mock names across data/layout files.
+- [x] Guard `fundingAmount` display in `Home.tsx` and `ProjectDetail.tsx`; clean `MobileNavDrawer.tsx` Apps subtitle.
+- **Requirements**: REQ-CONTACT-03, REQ-CLEAN-01, REQ-CLEAN-02, REQ-CLEAN-03
+
+### Phase 28: Build Verification & Live Netlify Deployment
+- [x] Verify TypeScript compilation and Vite production bundle (`npm run build`).
+- [ ] Deploy live to Netlify (blocked on expired Netlify MCP proxy token / missing `NETLIFY_AUTH_TOKEN` in CLI).
+- **Requirements**: REQ-DEPLOY-03

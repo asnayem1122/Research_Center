@@ -34,7 +34,7 @@ export const mockGrants: GrantOpportunity[] = [
       'At least one AIRIC faculty member or registered research fellow as Principal Investigator',
       'Preliminary intellectual property disclosure filed with the Office of Technology Licensing',
     ],
-    contactEmail: 'grants@airic.research.edu',
+    contactEmail: 'airicinstitute@gmail.com',
   },
   {
     id: 'g-2',
@@ -54,7 +54,7 @@ export const mockGrants: GrantOpportunity[] = [
       'Commitment to open-access publication in JAIR or peer-reviewed indexed venue',
       'Clear reproducibility benchmark and dataset release protocol',
     ],
-    contactEmail: 'seed-research@airic.research.edu',
+    contactEmail: 'airicinstitute@gmail.com',
   },
   {
     id: 'g-3',
@@ -74,7 +74,7 @@ export const mockGrants: GrantOpportunity[] = [
       'Proposal endorsed by an AIRIC Resource Person or affiliated faculty mentor',
       'Participation in monthly Young Scientist research colloquiums and JAIR submissions',
     ],
-    contactEmail: 'young-scientists@airic.research.edu',
+    contactEmail: 'airicinstitute@gmail.com',
   },
   {
     id: 'g-4',
@@ -94,6 +94,6 @@ export const mockGrants: GrantOpportunity[] = [
       'Field testing protocol involving at least 500 regional agricultural growers',
       'Integration compatibility with FlowerDoctorBD data standard',
     ],
-    contactEmail: 'industry-grants@airic.research.edu',
+    contactEmail: 'innovationcenterbd@gmail.com',
   },
 ];

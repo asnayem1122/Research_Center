@@ -24,7 +24,7 @@ export const MyPublications: React.FC = () => {
 
   const [formState, setFormState] = useState({
     title: '',
-    authors: 'Dr. Marcus Vance, Dr. Julian Richter',
+    authors: 'Mashkurul Alam Ohi',
     venue: '',
     year: '2026',
     type: 'Conference' as PublicationType,
@@ -47,7 +47,7 @@ export const MyPublications: React.FC = () => {
     setIsEditing(null);
     setFormState({
       title: '',
-      authors: 'Dr. Marcus Vance, Dr. Julian Richter',
+      authors: 'Mashkurul Alam Ohi',
       venue: '',
       year: '2026',
       type: 'Conference',

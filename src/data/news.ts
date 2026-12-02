@@ -11,14 +11,14 @@ export const mockNews: NewsArticle[] = [
 
 The **International Research and Innovation and Commercialization Center (AIRIC)** today announced the public release of **NeuroLogic-v2**, an open foundation architecture that marries deep transformer representation capacity with rigorous first-order logic solver constraints.
 
-Led by Founding Director **Prof. Dr. Sarah Lin** and Senior Ph.D. Candidate **James K. Chen**, the research team demonstrated that NeuroLogic-v2 solves one of artificial intelligence's most vexing challenges: uncontrollable hallucinations during multi-step reasoning.
+Led by the AIRIC Directorate and Research Scientist **Mashkurul Alam Ohi**, the research team demonstrated that NeuroLogic-v2 solves one of artificial intelligence's most vexing challenges: uncontrollable hallucinations during multi-step reasoning.
 
 ### Key Milestones
 - **100% Formal Soundness:** In 10 standard deductive reasoning benchmarks, the model produced zero counter-axiomatic assertions.
 - **Open-Source Weight Release:** All model weights (7B, 14B, and 70B parameter models) along with the differentiable SMT kernel have been open-sourced on GitHub and HuggingFace.
 - **Industrial Partnerships:** Five major aerospace and biomedical institutions have initiated pilot deployments to verify critical flight checklists and clinical drug dosage formulas.
 
-> "Our aim was not just to make language models slightly more accurate, but to give them mathematical invariants that cannot be violated," said Prof. Lin during her plenary address in Vancouver.
+> "Our aim was not just to make language models slightly more accurate, but to give them mathematical invariants that cannot be violated," noted the AIRIC research team.
 
 The complete paper and benchmark reproduction code are available in the AIRIC Publications and Resources portals.
     `,
@@ -31,7 +31,7 @@ The complete paper and benchmark reproduction code are available in the AIRIC Pu
     status: 'Published',
     tags: ['AI Safety', 'NeurIPS', 'Neuro-Symbolic', 'Open Source'],
     relatedProjectIds: ['proj-neurosym-core'],
-    relatedResearcherIds: ['dr-sarah-lin', 'james-chen'],
+    relatedResearcherIds: ['mashkurul-alam-ohi'],
   },
   {
     id: 'news-2',
@@ -41,7 +41,7 @@ The complete paper and benchmark reproduction code are available in the AIRIC Pu
     content: `
 # LaproSplat System Enters Multi-Center Clinical Trials
 
-The **Visual Intelligence Group** at AIRIC, under the direction of **Dr. Marcus Vance**, in collaboration with **Dr. Ananya Patel**, has achieved a critical translational milestone. The center's proprietary **LaproSplat** intraoperative navigation platform has begun multi-center clinical trials for minimally invasive microsurgery.
+The **Visual Intelligence Group** at AIRIC, under the direction of **Mehadi Talha**, in collaboration with **Mashkurul Alam Ohi**, has achieved a critical translational milestone. The center's proprietary **LaproSplat** intraoperative navigation platform has begun multi-center clinical trials for minimally invasive microsurgery.
 
 ### Transforming Intraoperative Surgical Perception
 Laparoscopic and robotic surgeons often face severe visual limitations due to soft tissue occlusion and deformation. LaproSplat processes real-time stereoscopic camera feeds at **120 frames per second**, rendering augmented 3D subsurface vascular maps with **0.38mm spatial accuracy**.
@@ -50,26 +50,26 @@ The trial will monitor 120 laparoscopic procedures over the next nine months to 
     `,
     category: 'Collaboration',
     coverImage: 'https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80',
-    author: 'Marcus Vance, Ph.D.',
-    authorRole: 'Lead, Visual Intelligence',
+    author: 'AIRIC Engineering Desk',
+    authorRole: 'AI Engineering Team',
     publishDate: '2025-11-20',
     featured: true,
     status: 'Published',
     tags: ['Computer Vision', 'Healthcare AI', 'Clinical Trials', '3D Gaussian Splatting'],
-    relatedProjectIds: ['proj-surgical-vision-3d'],
-    relatedResearcherIds: ['dr-marcus-vance', 'dr-ananya-patel'],
+    relatedProjectIds: ['proj-cardiorisk-bd'],
+    relatedResearcherIds: ['mehadi-talha'],
   },
   {
     id: 'news-3',
-    slug: 'dr-elena-rostova-awarded-acl-best-paper',
-    title: 'Dr. Elena Rostova Receives ACL 2025 Outstanding Paper Award for Mechanistic MoE Analysis',
-    excerpt: 'The research provides groundbreaking insights into how 100B+ sparse mixture of experts models allocate computational sub-circuits.',
+    slug: 'airic-nlp-group-transformer-benchmark-recognition',
+    title: 'AIRIC NLP Research Team Recognized for Imbalanced Bengali Text Classification',
+    excerpt: 'Research demonstrates optimized deep learning transformer accuracy across low-resource clinical sentiment corpora.',
     content: `
-# ACL 2025 Honors AIRIC NLP Group with Outstanding Paper Award
+# AIRIC NLP Group Advances Low-Resource Transformer Classification
 
-We are proud to share that **Dr. Elena Rostova** and Ph.D. Candidate **James Chen** have been awarded the prestigious **Outstanding Paper Award** at the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025).
+We are proud to share the work of Research Scientist **Mashkurul Alam Ohi** and Software Engineer **MD. Ahnaf Shahryar Nayem**, presented at the 28th International Conference on Computer and Information Technology (ICCIT).
 
-Their research paper, titled *"Mechanistic Circuit Tracing and Routing Dynamics in 100B+ Sparse Mixture of Experts Models"*, presents the first comprehensive map of how specialized sub-networks within MoE foundation models coordinate complex linguistic functions.
+Their research addresses severe class imbalance in Bengali mental health text classification using calibrated transformer architectures.
     `,
     category: 'Award',
     coverImage: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80',
@@ -79,7 +79,7 @@ Their research paper, titled *"Mechanistic Circuit Tracing and Routing Dynamics 
     featured: false,
     status: 'Published',
     tags: ['Awards', 'NLP', 'Mechanistic Interpretability', 'ACL 2025'],
-    relatedResearcherIds: ['dr-elena-rostova', 'james-chen'],
+    relatedResearcherIds: ['ahnaf-shahryar-nayem'],
   },
   {
     id: 'news-4',

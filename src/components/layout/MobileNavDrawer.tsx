@@ -221,9 +221,6 @@ export const MobileNavDrawer: React.FC<MobileNavDrawerProps> = ({
                     <div className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">
                       Apps & Software
                     </div>
-                    <div className="text-[11px] text-slate-500 dark:text-slate-400 truncate mt-0.5">
-                      Proprietary Software Systems
-                    </div>
                   </div>
                 </div>
                 <ArrowRight className="w-4 h-4 text-slate-400 shrink-0" />

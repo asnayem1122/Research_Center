@@ -7,6 +7,7 @@ export const airicLogo = airicLogoAsset;
 interface LogoProps {
   size?: 'sm' | 'md' | 'lg' | 'xl';
   showSubtitle?: boolean;
+  subtitleText?: string;
   showBadge?: boolean;
   className?: string;
   asLink?: boolean;
@@ -14,16 +15,17 @@ interface LogoProps {
 
 export const Logo: React.FC<LogoProps> = ({
   size = 'md',
-  showSubtitle = false,
+  showSubtitle = true,
+  subtitleText = 'Innovation Center BD',
   showBadge = false,
   className = '',
   asLink = true,
 }) => {
   const sizeMap = {
-    sm: { img: 'w-8 h-8', text: 'text-base', sub: 'text-[10px]' },
-    md: { img: 'w-10 h-10', text: 'text-lg sm:text-xl', sub: 'text-[11px]' },
-    lg: { img: 'w-14 h-14', text: 'text-2xl', sub: 'text-xs' },
-    xl: { img: 'w-20 h-20', text: 'text-3xl', sub: 'text-sm' },
+    sm: { img: 'w-8 h-8', text: 'text-base', sub: 'text-[8px] tracking-wide' },
+    md: { img: 'w-10 h-10', text: 'text-lg sm:text-xl', sub: 'text-[9px] sm:text-[10px] tracking-wide' },
+    lg: { img: 'w-14 h-14', text: 'text-2xl', sub: 'text-[11px] tracking-wide' },
+    xl: { img: 'w-20 h-20', text: 'text-3xl', sub: 'text-xs tracking-wide' },
   };
 
   const { img, text, sub } = sizeMap[size];
@@ -46,7 +48,7 @@ export const Logo: React.FC<LogoProps> = ({
           }}
         />
       </div>
-      <div className="flex flex-col text-left">
+      <div className="flex flex-col text-left justify-center">
         <div className="flex items-center gap-2">
           <span className={`${text} font-black tracking-tight text-slate-900 dark:text-white font-sans leading-none`}>
             AIRIC <span className="font-bold text-cyan-700 dark:text-cyan-400">Institute</span>
@@ -58,8 +60,8 @@ export const Logo: React.FC<LogoProps> = ({
           )}
         </div>
         {showSubtitle && (
-          <span className={`${sub} font-medium text-slate-600 dark:text-slate-300 tracking-tight mt-0.5 hidden sm:block leading-tight`}>
-            Advanced Intelligence Research, Innovation & Commercialization Institute
+          <span className={`${sub} italic font-medium text-cyan-700/90 dark:text-cyan-400/90 mt-0.5 leading-none`}>
+            {subtitleText}
           </span>
         )}
       </div>

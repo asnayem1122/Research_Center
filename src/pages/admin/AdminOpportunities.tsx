@@ -29,9 +29,9 @@ export const AdminOpportunities: React.FC = () => {
     deadline: '2026-06-30',
     status: 'Open' as 'Open' | 'Closed' | 'Under Review',
     overview: '',
-    location: 'Cambridge, MA (On-Campus)',
+    location: 'Baridhara, Dhaka-1212',
     researchAreaId: 'ai-core',
-    supervisorId: 'dr-sarah-lin',
+    supervisorId: 'mashkurul-alam-ohi',
     requirements: 'Ph.D. in Computer Science or related field\nFirst-author publications at Tier-1 venues\nStrong proficiency in PyTorch/C++',
   });
 
@@ -56,9 +56,9 @@ export const AdminOpportunities: React.FC = () => {
       deadline: '2026-09-30',
       status: 'Open',
       overview: '',
-      location: 'Cambridge, MA (On-Campus)',
+      location: 'Baridhara, Dhaka-1212',
       researchAreaId: 'ai-core',
-      supervisorId: 'dr-sarah-lin',
+      supervisorId: 'mashkurul-alam-ohi',
       requirements: 'Strong mathematical background\nExperience with deep generative architectures\nDemonstrated publication track record',
     });
     setModalOpen(true);

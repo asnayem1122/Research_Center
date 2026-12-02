@@ -7,14 +7,15 @@ Build a world-class, ultra-responsive web platform for AIRIC (Advanced Intellige
 
 ---
 
-## Current Milestone: v1.7 Appoint MD. Ahnaf Shahryar Nayem as Software Engineer
+## Current Milestone: v2.1 Official Contact Info, Dhaka Address & Italic Subtitle Styling
 
-**Goal:** Appoint and integrate MD. Ahnaf Shahryar Nayem as a Software Engineer in the AIRIC faculty and Experts network directory, featuring his profile, portrait, and specialization in Full-Stack Platforms and Distributed Systems.
+**Goal:** Update the entire AIRIC platform with the official institutional emails (`airicinstitute@gmail.com`, `innovationcenterbd@gmail.com`) and Dhaka headquarters address (`House: 30 (6th Flr), Road: 1/A, Block -J, Baridhara, Dhaka-1212`), style the `Innovation Center BD` brand subtitle in italic and small typography, and purge remaining stale contact/mock person leftovers across components and portals.
 
 **Target features:**
-- Profile & Photo Asset: Save uploaded portrait to `public/ahnaf-shahryar-nayem.jpg` and `src/assets/ahnaf-shahryar-nayem.jpg`, and integrate MD. Ahnaf Shahryar Nayem into `src/data/researchers.ts` with contact email `asnayem1122@gmail.com`, phone `+880 17038957`, and role `Software Engineer`.
-- Experts Directory Presentation: Map to the 'Software Engineer' category under Leadership & Research Faculty on the `/experts` directory page.
-- Category UI & Metrics: Activate the 'Software Engineer' category filter pill (count: 1) and render his card with the rose/blue Software Engineer badge and direct communication links.
+1. **Logo Subtitle Typography**: Format `Innovation Center BD` in italic, Title Case, and small font size beneath `AIRIC Institute` in `src/components/ui/Logo.tsx`.
+2. **Official Contact Info & Headquarters Address**: Update `Contact.tsx`, `Footer.tsx`, `funding.ts`, `journals.ts`, and `opportunities.ts` with `airicinstitute@gmail.com`, `innovationcenterbd@gmail.com`, and `House: 30 (6th Flr), Road: 1/A, Block -J, Baridhara, Dhaka-1212`.
+3. **Final Mock Cleanup**: Remove remaining stale placeholder names/emails (`Sarah Lin`, `Marcus Vance`, `Elena Rostova`, `Cambridge, MA`) from `Navbar.tsx`, `AuthContext.tsx`, `AdminLayout.tsx`, `ResearcherLayout.tsx`, `Journals.tsx`, `YoungScientists.tsx`, `GlobalSearchModal.tsx`, `Apps.tsx`, `Projects.tsx`, `MobileNavDrawer.tsx`.
+4. **Verification & Live Deployment**: Build cleanly (`tsc && vite build`), verify locally, and deploy to Netlify.
 
 ---
 
@@ -25,6 +26,9 @@ Build a world-class, ultra-responsive web platform for AIRIC (Advanced Intellige
 4. **Experts Directory Roster Alignment** (Phases 13-14 completed 2026-11-20).
 5. **Appoint Mashkurul Alam Ohi as Scientist** (Phases 15-16 completed 2026-11-20).
 6. **Appoint Mehadi Talha as AI Engineer** (Phases 17-18 completed 2026-11-20).
+7. **Appoint MD. Ahnaf Shahryar Nayem as Software Engineer** (Phases 19-20 completed 2026-11-20).
+8. **Add Innovation Center Under Brand Text** (Phases 21-22 completed 2026-11-28).
+9. **Global Left Menubar, Real Projects Integration & Mock Cleanup** (Phases 23-25 completed 2026-11-28).
 
 ---
 

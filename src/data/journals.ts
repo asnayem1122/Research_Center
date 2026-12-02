@@ -46,9 +46,9 @@ export const journalData: Record<string, JournalInfo> = {
       'Mathematical Foundations of Multimodal Learning',
     ],
     aims: 'The Journal of Advanced Intelligent Research (JAIR) publishes high-impact, rigorous theoretical, algorithmic, and experimental research bridging foundational artificial intelligence, computational neuroscience, and quantum algorithmic computing.',
-    editorInChief: 'Prof. Dr. Sarah Lin, Ph.D. (Director of AI & Neural Systems)',
-    managingEditor: 'Dr. Marcus Vance, Ph.D. (Lead AI Architect)',
-    submissionEmail: 'jair-submissions@airic.research.edu',
+    editorInChief: 'Prof. Dr. Hu Guoqing (Chief Advisor)',
+    managingEditor: 'Mashkurul Alam Ohi (Research Scientist)',
+    submissionEmail: 'airicinstitute@gmail.com',
     latestIssue: 'Volume 4, Issue 3 (Fall 2026)',
     articles: [
       {
@@ -69,7 +69,7 @@ export const journalData: Record<string, JournalInfo> = {
       },
       {
         title: 'Formal Verification of Post-Quantum Cryptographic Key Encapsulation in Edge Telemetry',
-        authors: 'Tanvir Hossain, Marcus Vance',
+        authors: 'Mashkurul Alam Ohi, Mehadi Talha',
         doi: '10.5281/jair.2026.4033',
         pages: 'pp. 189–210',
         volume: 'Vol. 4, No. 3',
@@ -96,9 +96,9 @@ export const journalData: Record<string, JournalInfo> = {
       'Socioeconomic Impact of Autonomous Public Infrastructure',
     ],
     aims: 'JAIRIC bridges the critical chasm between laboratory discovery and industrial commercialization. It showcases peer-reviewed prototypes, technology readiness transitions (TRL 4 to 9), licensing legal frameworks, and validated socio-economic deployment studies.',
-    editorInChief: 'Engr. Mahfuzur Rahman, LL.M. / M.Sc. (Chief Commercialization Officer)',
-    managingEditor: 'Dr. Shahriar Chowdhury, Ph.D. (Director of Rapid Prototyping)',
-    submissionEmail: 'jairic-submissions@airic.research.edu',
+    editorInChief: 'Lt Col Md Shameem Reza, PhD (retd) (Executive Advisor)',
+    managingEditor: 'Mehadi Talha (AI Engineer)',
+    submissionEmail: 'innovationcenterbd@gmail.com',
     latestIssue: 'Volume 2, Issue 2 (Winter 2026)',
     articles: [
       {

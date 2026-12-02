@@ -41,7 +41,7 @@ export const mockResources: ResourceItem[] = [
     accessLevel: 'Public',
     downloadsCount: 68900,
     addedDate: '2025-09-10',
-    author: 'Dr. Elena Rostova & NLP Team',
+    author: 'Mashkurul Alam Ohi & NLP Team',
   },
   {
     id: 'res-swarm-mesh-ros2',

@@ -117,7 +117,7 @@ export const Navbar: React.FC = () => {
 
   return (
     <>
-      <header className={`${isHome ? 'sticky top-0 w-full' : 'fixed top-0 left-0 right-0'} z-40 shadow-xs`}>
+      <header className="sticky top-0 z-40 w-full shadow-xs">
         <div
           className={`transition-all duration-300 ${
             isScrolled
@@ -128,7 +128,7 @@ export const Navbar: React.FC = () => {
           <div className="w-full px-3 sm:px-5 lg:px-6 flex items-center justify-between gap-3 lg:gap-6">
             {/* Brand Logo - Official Seal & AIRIC Institute Brand */}
             <div className="shrink-0 mr-3 lg:mr-6">
-              <Logo size="md" showSubtitle={false} />
+              <Logo size="md" />
             </div>
 
             {/* Desktop Navigation Links */}
@@ -285,7 +285,7 @@ export const Navbar: React.FC = () => {
                   >
                     <div className="flex flex-col">
                       <span className="font-medium">Researcher Portal</span>
-                      <span className="text-[10px] text-slate-500 dark:text-slate-400">Dr. Marcus Vance</span>
+                      <span className="text-[10px] text-slate-500 dark:text-slate-400">Mashkurul Alam Ohi</span>
                     </div>
                     {role === 'researcher' && <span className="w-1.5 h-1.5 rounded-full bg-cyan-500"></span>}
                   </button>
@@ -297,7 +297,7 @@ export const Navbar: React.FC = () => {
                   >
                     <div className="flex flex-col">
                       <span className="font-medium">Director Admin CMS</span>
-                      <span className="text-[10px] text-slate-500 dark:text-slate-400">Prof. Sarah Lin</span>
+                      <span className="text-[10px] text-slate-500 dark:text-slate-400">Prof. Dr. Hu Guoqing</span>
                     </div>
                     {role === 'admin' && <span className="w-1.5 h-1.5 rounded-full bg-purple-500"></span>}
                   </button>

@@ -27,11 +27,11 @@ export const mockApplications: Application[] = [
     currentInstitution: 'University of Toronto',
     degreeLevel: 'M.S. in Computer Science (Vision)',
     gpa: '3.92 / 4.00',
-    statementOfPurpose: 'I have 3 years of hands-on experience in 3D Gaussian Splatting and CUDA acceleration. Working with Dr. Marcus Vance on real-time intraoperative guidance aligns with my goal of building clinically validated medical AR systems.',
+    statementOfPurpose: 'I have 3 years of hands-on experience in 3D Gaussian Splatting and CUDA acceleration. Working with AIRIC Visual Intelligence Lab on real-time intraoperative guidance aligns with my goal of building clinically validated medical AR systems.',
     resumeUrl: 'https://AIRIC.org/resumes/s_meng_cv.pdf',
     status: 'Interview',
     submittedDate: '2026-08-14',
-    notes: 'Strong coding portfolio on GitHub. Interview scheduled with Dr. Vance and Dr. Patel.',
+    notes: 'Strong coding portfolio on GitHub. Interview scheduled with AIRIC Research Committee.',
   },
   {
     id: 'app-003',
@@ -90,7 +90,7 @@ export const mockCollaborations: Collaboration[] = [
     proposalSummary: 'Evaluating integration of AIRIC LaproSplat 3D dynamic vision engine into Siemens next-generation robotic surgical console prototypes.',
     status: 'Approved',
     submittedDate: '2026-07-18',
-    assignedResearcherId: 'dr-marcus-vance',
+    assignedResearcherId: 'mashkurul-alam-ohi',
     notes: 'Sponsored research agreement finalized ($1.2M commitment over 2 years).',
   },
   {
@@ -104,6 +104,6 @@ export const mockCollaborations: Collaboration[] = [
     proposalSummary: 'Applying neuro-symbolic reasoning models to high-energy particle physics collision track reconstruction and invariant conservation laws.',
     status: 'Under Review',
     submittedDate: '2026-08-22',
-    assignedResearcherId: 'dr-sarah-lin',
+    assignedResearcherId: 'mehadi-talha',
   }
 ];

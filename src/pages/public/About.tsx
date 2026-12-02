@@ -77,49 +77,6 @@ export const About: React.FC = () => {
         </div>
       </section>
 
-      {/* Director's Message */}
-      <section className="container mx-auto px-4 lg:px-8">
-        <div className="p-8 sm:p-12 rounded-3xl border border-slate-200 dark:border-cyan-500/30 bg-white dark:bg-slate-900/80 backdrop-blur-xl shadow-xl dark:shadow-2xl relative overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            <div className="lg:col-span-4 text-center lg:text-left">
-              <div className="relative inline-block rounded-2xl overflow-hidden border-2 border-cyan-500/40 shadow-xl mb-4">
-                <img
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80"
-                  alt="Prof. Dr. Sarah Lin"
-                  className="w-48 sm:w-60 h-60 object-cover"
-                />
-              </div>
-              <h4 className="text-xl font-extrabold text-slate-900 dark:text-slate-100">Prof. Dr. Sarah Lin</h4>
-              <p className="text-xs text-cyan-700 dark:text-cyan-400 font-mono font-bold">Founding Director & Chief Scientist</p>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">IEEE & ACM Fellow • Ph.D. Stanford</p>
-            </div>
-
-            <div className="lg:col-span-8 space-y-4 text-slate-700 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
-              <Badge variant="cyan">Director's Statement</Badge>
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 tracking-tight">
-                "Bridging Fundamental Discovery and Global Commercialization"
-              </h3>
-              <p>
-                At AIRIC, we believe the current paradigm of artificial intelligence and deep-tech is approaching a critical scientific and economic inflection point. While laboratory foundation models demonstrate startling conversational fluency, high-stakes endeavors—such as robotic surgery, autonomous transportation, and molecular pharmacology—demand verifiable precision and scalable commercial translation.
-              </p>
-              <p>
-                Our center was founded on the conviction that the future belongs to integrated neuro-symbolic systems, verifiable autonomy, and streamlined technology transfer pipelines that move discoveries from academic bench to global markets.
-              </p>
-              <p>
-                We invite visionary researchers, doctoral scholars, investors, and industrial leaders from around the globe to collaborate with us in forging this new era.
-              </p>
-              <div className="pt-2">
-                <Link to="/researchers/dr-sarah-lin">
-                  <Button variant="cyan" size="sm">
-                    View Director's Academic Profile <ArrowRight className="w-3.5 h-3.5 ml-1" />
-                  </Button>
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Institutional Timeline / Milestones */}
       <section className="container mx-auto px-4 lg:px-8 max-w-4xl">
         <div className="text-center mb-12">

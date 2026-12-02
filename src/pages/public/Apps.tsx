@@ -399,7 +399,7 @@ export const Apps: React.FC = () => {
                   <input
                     type="text"
                     required
-                    placeholder="e.g. Dr. Marcus Vance, Enterprise Architecture Lead"
+                    placeholder="e.g. Evaluator Name, Organization"
                     value={reviewerAffiliation}
                     onChange={e => setReviewerAffiliation(e.target.value)}
                     className="w-full h-9 px-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-700 text-xs focus:ring-2 focus:ring-cyan-500 focus:outline-none"

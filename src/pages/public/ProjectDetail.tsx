@@ -54,10 +54,12 @@ export const ProjectDetail: React.FC = () => {
                 <Calendar className="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400" />
                 {project.startDate} {project.endDate ? `– ${project.endDate}` : '(Active)'}
               </span>
-              <span className="px-3 py-1.5 rounded-xl bg-cyan-50 dark:bg-slate-800/80 border border-cyan-200 dark:border-slate-700 text-cyan-800 dark:text-cyan-400 flex items-center gap-1.5 font-bold">
-                <DollarSign className="w-3.5 h-3.5" />
-                {project.fundingAmount}
-              </span>
+              {project.fundingAmount && (
+                <span className="px-3 py-1.5 rounded-xl bg-cyan-50 dark:bg-slate-800/80 border border-cyan-200 dark:border-slate-700 text-cyan-800 dark:text-cyan-400 flex items-center gap-1.5 font-bold">
+                  <DollarSign className="w-3.5 h-3.5" />
+                  {project.fundingAmount}
+                </span>
+              )}
               {project.githubUrl && (
                 <a
                   href={project.githubUrl}

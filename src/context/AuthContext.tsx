@@ -13,28 +13,28 @@ interface AuthContextType {
 const mockUsers: Record<Role, User> = {
   admin: {
     id: 'usr-admin-01',
-    name: 'Prof. Dr. Sarah Lin',
-    email: 'director@AIRIC.org',
+    name: 'Prof. Dr. Hu Guoqing',
+    email: 'airicinstitute@gmail.com',
     role: 'admin',
-    avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80',
-    title: 'Founding Director & Chief Scientist',
-    department: 'School of Computer Science & AI',
+    avatar: '/prof-dr-hu-guoqing.jpg',
+    title: 'Chief Advisor & Professor, Ph.D. Supervisor (SCUT)',
+    department: 'Chief Advisory Directorate & Supreme Governance',
   },
   researcher: {
     id: 'usr-researcher-02',
-    name: 'Dr. Marcus Vance',
-    email: 'm.vance@AIRIC.org',
+    name: 'Mashkurul Alam Ohi',
+    email: 'ohi@AIRIC.org',
     role: 'researcher',
-    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80',
-    title: 'Lead Investigator, Visual Intelligence',
-    department: 'Department of Electrical & Computer Engineering',
+    avatar: '/mashkurul-alam-ohi.png',
+    title: 'Research Scientist (NLP, Deep Learning & Transformers)',
+    department: 'Foundational AI & Natural Language Processing Lab',
   },
   guest: {
     id: 'usr-guest-00',
     name: 'Guest Visitor',
-    email: 'guest@AIRIC.org',
+    email: 'airicinstitute@gmail.com',
     role: 'guest',
-    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=300&q=80',
+    avatar: '/AIRIC-logo.jpg',
   }
 };
 
